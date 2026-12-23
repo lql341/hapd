@@ -295,4 +295,4 @@ The keystore password is best supplied via `HAPD_P12_PWD`, not `--password`
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MITNC-1.0. See [LICENSE](LICENSE).

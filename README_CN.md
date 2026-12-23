@@ -286,4 +286,4 @@ hapd --json deploy app.hap   # -> {"out": ..., "bundle": ...}
 
 ## 许可
 
-MIT，见 [LICENSE](LICENSE)。
+MITNC-1.0，见 [LICENSE](LICENSE)。
